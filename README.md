@@ -1,3 +1,4 @@
+
 # IoT Based Smart Factory System
 
 ## Overview
@@ -13,7 +14,6 @@ The system monitors:
 
 The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 
----
 
 ## Features
 
@@ -26,7 +26,6 @@ The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 * Cloud dashboard monitoring
 * ESP32 WiFi connectivity
 
----
 
 ## Components Used
 
@@ -39,7 +38,6 @@ The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 * LED
 * Jumper Wires
 
----
 
 ## Software Used
 
@@ -48,7 +46,7 @@ The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 * Blynk IoT Platform
 * WokWi/Tinkercad
 
----
+
 
 ## Applications
 
@@ -58,7 +56,7 @@ The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 * Energy management
 * Worker safety monitoring
 
----
+
 
 ## Future Improvements
 
@@ -69,10 +67,14 @@ The collected data is sent to the Blynk cloud dashboard for remote monitoring.
 * Mobile notifications
 * Camera surveillance integration
 
----
+
 
 ## Author
 
 Bhymi M Manoj
 Electrical Engineering
 IIT Ropar
+
+# Smart-factory-system
+ESP32 based smart factory monitoring using Blynk
+ e8631227153bffbe497f5184c8051c2daff833ac
